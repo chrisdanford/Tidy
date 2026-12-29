@@ -24,10 +24,6 @@ If you use iCloud Photos, Apple syncs those changes as it does any other change 
 
 Tidy remembers a few settings, such as how much space it has saved for you. These stay on your device and in your own iCloud account through Apple's key-value storage, which only your devices can read.
 
-## Purchases
-
-If you buy Recovered Storage credit, Apple handles the payment through the App Store. Tidy only learns that a purchase went through. Your credit balance is kept with your settings, in your own iCloud account.
-
 ## Notifications
 
 If you allow notifications, Tidy uses them only to tell you when it has found something to clean up, or that converting videos paused when you left the app. Notifications are created on your device; nothing is sent from a server.
